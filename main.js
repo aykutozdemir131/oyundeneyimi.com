@@ -1,0 +1,1 @@
+async function renderIndex(){const r=await fetch('data/news.json');const d=await r.json();document.getElementById('home').innerHTML='<div class="card"><h1>'+d.items[0].title+'</h1><p>'+d.items[0].excerpt+'</p></div>'} document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('home')) renderIndex();});

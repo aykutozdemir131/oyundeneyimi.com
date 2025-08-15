@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "title": "Gamescom 2025: Neler Beklemeli?",
+      "excerpt": "Açılış gecesi ve duyurular.",
+      "date": "2025-08-15",
+      "slug": "gamescom-2025",
+      "image": "assets/hero.svg",
+      "category": "Haber",
+      "author": "Editör",
+      "tags": [
+        "gamescom"
+      ]
+    }
+  ]
+}
